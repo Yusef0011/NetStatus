@@ -9,7 +9,7 @@
 
 ## 🖼️ Preview
 
-![Net Status Dashboard](/assets/img.png)
+![Net Status Dashboard](assets/img.png)
 
 ## ✨ Features
 
