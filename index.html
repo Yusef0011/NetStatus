@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Net Status – Anime</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Vazirmatn:wght@400;700;800&family=Zen+Maru+Gothic:wght@500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-s="ok">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-w0" viewBox="0 0 24 24"><path d="M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M2.5 8.8a15 15 0 0 1 4-2.6M21.500 8.800a15 15 0 0 0-8-3.700"/><circle class="f" cx="12" cy="19.500" r="1.300"/><path d="M3 3l18 18" stroke-width="2.600"/></symbol>
+<symbol id="i-w1" viewBox="0 0 24 24"><path d="M9 16a5 5 0 0 1 6 0"/><circle class="f" cx="12" cy="19.500" r="1.300"/></symbol>
+<symbol id="i-w2" viewBox="0 0 24 24"><path d="M5.5 12.500a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle class="f" cx="12" cy="19.500" r="1.300"/></symbol>
+<symbol id="i-w3" viewBox="0 0 24 24"><path d="M2.500 8.800a15 15 0 0 1 17-2.500M5.500 12.500a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle class="f" cx="12" cy="19.500" r="1.300"/><path class="f" d="M20 1.500l1 2.500 2.500 1-2.500 1-1 2.500-1-2.500-2.500-1 2.500-1z"/></symbol>
+<symbol id="i-ping" viewBox="0 0 24 24"><path d="M2 12h5l2.500-6.500 4 13 2.500-6.500h6"/></symbol>
+<symbol id="i-jit" viewBox="0 0 24 24"><path d="M2 12c2-7 4-7 6 0s4 7 6 0 4-7 6 0"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></symbol>
+<symbol id="i-ul" viewBox="0 0 24 24"><path d="M12 17V5m0 0l-5 5m5-5l5 5M4 20h16"/></symbol>
+<symbol id="i-net" viewBox="0 0 24 24"><path d="M4 20v-4M9 20v-8M14 20V8M19 20V4"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle class="f" cx="8.500" cy="8.500" r="1.400"/><circle class="f" cx="15.500" cy="8.500" r="1.400"/><circle class="f" cx="12" cy="12" r="1.400"/><circle class="f" cx="8.500" cy="15.500" r="1.400"/><circle class="f" cx="15.500" cy="15.500" r="1.400"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.800"/><path d="M3 17l5-4 4 3 3-2 6 4"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-auto" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 4v4h-4"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.500 3.500 3.500 14.500 0 18M12 3c-3.500 3.500-3.500 14.500 0 18"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.500"/><path d="M12 12l6-6"/></symbol>
+</defs></svg>
+<div class="sky" id="sky"><div class="moon"></div></div>
+
+<div class="wrap">
+<header>
+  <h1>NET STATUS </h1>
+  <div class="hbtns"><button class="btn ghost" id="lang"><svg class="ic"><use href="#i-globe"/></svg><span id="langt">EN</span></button>
+  <button class="btn ghost" id="auto"><svg class="ic"><use href="#i-auto"/></svg><span id="autot"></span></button></div>
+</header>
+
+<section class="card hero">
+  <div class="frame"><div class="pic" id="pic">
+    <div class="lines"></div>
+    <div class="badge"><svg class="ic"><use id="bi" href="#i-w2"/></svg><div><b id="st">...</b></div></div>
+  </div></div>
+  <div class="right">
+    <div class="gauge">
+      <svg viewBox="0 0 220 220">
+        <g class="rune"><circle cx="110" cy="110" r="106" fill="none" stroke="var(--c)" stroke-width="1.5" stroke-dasharray="3 7" opacity=".8"/>
+          <polygon points="110,6 200,162 20,162" fill="none" stroke="var(--c)" stroke-width="1" opacity=".35"/></g>
+        <g class="rune2"><polygon points="110,214 20,58 200,58" fill="none" stroke="var(--c)" stroke-width="1" opacity=".35"/>
+          <circle cx="110" cy="110" r="78" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="14 6" opacity=".25"/></g>
+        <circle class="trk" cx="110" cy="110" r="90" stroke-dasharray="424.1 565.5" transform="rotate(135 110 110)"/>
+        <circle class="fg" id="fg" cx="110" cy="110" r="90" transform="rotate(135 110 110)"/>
+      </svg>
+      <div class="gv"><div><b id="gn">0</b><small id="gl">Mbps</small></div></div>
+    </div>
+    <div class="phase"><svg class="ic"><use href="#i-scan"/></svg><span id="ph"></span></div>
+    <div class="btns">
+      <button class="btn" id="go"><svg class="ic"><use href="#i-bolt"/></svg><span data-i="go"></span></button>
+      <button class="btn ghost" id="dice"><svg class="ic"><use href="#i-dice"/></svg><span data-i="dice"></span></button>
+    </div>
+    <div class="err" id="err"></div>
+  </div>
+</section>
+
+<section class="tiles">
+  <div class="card tile"><div class="ring"><svg class="ic"><use href="#i-ping"/></svg></div><div class="l">PING</div><div class="l" id="tg" style="font-size:.6rem;min-height:1em;opacity:.55"></div><div class="v"><span id="tp">--</span><small>ms</small></div></div>
+  <div class="card tile"><div class="ring"><svg class="ic"><use href="#i-jit"/></svg></div><div class="l">JITTER</div><div class="v"><span id="tj">--</span><small>ms</small></div></div>
+  <div class="card tile"><div class="ring"><svg class="ic"><use href="#i-dl"/></svg></div><div class="l">DOWNLOAD</div><div class="v"><span id="td">--</span><small>Mbps</small></div></div>
+  <div class="card tile"><div class="ring"><svg class="ic"><use href="#i-ul"/></svg></div><div class="l">UPLOAD</div><div class="v"><span id="tu">--</span><small>Mbps</small></div></div>
+  <div class="card tile"><div class="ring"><svg class="ic"><use href="#i-net"/></svg></div><div class="l">TYPE</div><div class="v"><span id="tt">--</span></div></div>
+</section>
+<section class="card spark"><svg viewBox="0 0 300 60" preserveAspectRatio="none"><polyline id="pl" points=""/></svg></section>
+
+<h2><svg class="ic"><use href="#i-img"/></svg><span data-i="gtitle"></span></h2>
+<p class="hint" data-i="hint"></p>
+<div class="gals" id="gals"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

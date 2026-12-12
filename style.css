@@ -1,0 +1,124 @@
+:root{--c:#5ec8ff;--ink:#140b3a}
+body[data-s=offline]{--c:#ff4d6d}body[data-s=weak]{--c:#ffb347}body[data-s=ok]{--c:#5ec8ff}body[data-s=great]{--c:#4dffc3}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font-family:'Vazirmatn','Zen Maru Gothic',system-ui,sans-serif;padding:22px 14px 60px;overflow-x:hidden;background:linear-gradient(180deg,#140b3a 0%,#2d1566 40%,#7b2f8f 78%,#e0609a 100%) fixed}
+.ic{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic .f{fill:currentColor;stroke:none}
+/* sky */
+.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.moon{position:absolute;top:70px;left:50%;width:min(70vw,460px);aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:radial-gradient(circle at 38% 34%,#fff 0,var(--c) 38%,transparent 68%);opacity:.3;transition:background .8s}
+.moon::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px dashed var(--c);opacity:.5;animation:spin 60s linear infinite}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.4)}}
+.petal{position:absolute;top:-30px;width:11px;height:15px;background:linear-gradient(135deg,#ffd3ea,#ff8cc6);border-radius:80% 0 80% 0;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(120px,110vh) rotate(720deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wrap{max-width:1020px;margin:auto}
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+h1{margin:0;font:400 1.7rem 'Dela Gothic One',sans-serif;letter-spacing:2px;direction:ltr;background:linear-gradient(90deg,#fff,var(--c),#ff9ad5);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px var(--c));display:flex;align-items:baseline;gap:10px}
+h1 small{font:900 .8rem 'Zen Maru Gothic';color:#fff;-webkit-text-fill-color:#fff;opacity:.8;letter-spacing:3px}
+/* cards */
+.card{position:relative;background:rgba(22,10,58,.6);border:2px solid rgba(255,255,255,.28);border-radius:26px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 0 0 5px rgba(255,255,255,.05),0 14px 40px rgba(0,0,0,.35);padding:18px}
+.card::after{content:"✦";position:absolute;top:8px;left:14px;color:var(--c);font-size:.95rem;text-shadow:0 0 8px var(--c);animation:tw 2.2s infinite}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+/* manga frame */
+.frame{transform:rotate(-1.5deg);padding:8px;background:#fff;border-radius:20px;box-shadow:8px 8px 0 var(--c),0 0 40px -6px var(--c);transition:box-shadow .6s}
+.pic{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle,#2d1566,#140b3a);color:var(--c)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:pop .65s cubic-bezier(.2,1.7,.4,1)}
+.pic .big{animation:pop .65s cubic-bezier(.2,1.7,.4,1);filter:drop-shadow(0 0 18px var(--c))}
+.pic .big .ic{width:46vmin;max-width:190px;height:auto;aspect-ratio:1;stroke-width:1.6}
+@keyframes pop{from{transform:scale(.3) rotate(-14deg);opacity:0}}
+.lines{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,#fff0 0 5deg,#ffffff30 5deg 5.8deg);opacity:0;transition:opacity .4s;mix-blend-mode:overlay;animation:spin 4s linear infinite;pointer-events:none}
+body.busy .lines{opacity:1}
+.badge{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px;background:linear-gradient(90deg,#0000,rgba(10,4,30,.88) 25%,rgba(10,4,30,.88) 75%,#0000);color:var(--c);text-shadow:0 0 10px var(--c)}
+.badge .ic{width:1.9em;height:1.9em}
+.badge b{display:block;font-size:1.25rem;line-height:1.1}
+.badge small{font:900 .78rem 'Zen Maru Gothic';letter-spacing:4px;opacity:.9;color:#fff}
+/* gauge */
+.right{display:flex;flex-direction:column;align-items:center;gap:12px}
+.gauge{position:relative;width:min(100%,290px)}
+.gauge svg{width:100%;display:block}
+.rune{transform-origin:110px 110px;animation:spin 18s linear infinite}
+.rune2{transform-origin:110px 110px;animation:spin 26s linear infinite reverse}
+body.busy .rune{animation-duration:3s}body.busy .rune2{animation-duration:5s}
+.trk{fill:none;stroke:#ffffff26;stroke-width:12;stroke-linecap:round}
+.fg{fill:none;stroke:var(--c);stroke-width:12;stroke-linecap:round;stroke-dasharray:0 565.5;transition:stroke-dasharray .25s,stroke .6s;filter:drop-shadow(0 0 8px var(--c))}
+.gv{position:absolute;inset:0;display:grid;place-content:center;text-align:center;direction:ltr}
+.gv b{font:400 2.5rem 'Dela Gothic One',sans-serif;text-shadow:0 0 14px var(--c)}
+.gv small{opacity:.8;font-size:.8rem;letter-spacing:2px}
+.phase{display:flex;align-items:center;gap:8px;min-height:1.6em;font-size:.92rem;opacity:.9}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:8px;border:3px solid #fff;border-radius:999px;padding:11px 22px;font:800 1rem Vazirmatn,sans-serif;cursor:pointer;color:var(--ink);background:linear-gradient(135deg,#fff,var(--c));box-shadow:4px 4px 0 var(--ink),0 0 22px -4px var(--c);transition:.15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink),0 0 28px 0 var(--c)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;padding:8px 16px;font-size:.85rem;box-shadow:none;border-width:2px}
+.err{color:#ffb347;font-size:.82rem;text-align:center;min-height:1.2em}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.tile{text-align:center;padding:16px 10px 14px}
+.tile .ring{width:44px;height:44px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;color:var(--c);background:rgba(255,255,255,.08);border:2px solid var(--c);box-shadow:0 0 14px -2px var(--c)}
+.tile .l{font:900 .74rem 'Zen Maru Gothic',sans-serif;letter-spacing:2px;opacity:.85;direction:ltr}
+.tile .l i{font-style:normal;color:var(--c);margin-left:6px}
+.tile .v{font:400 1.45rem 'Dela Gothic One',sans-serif;direction:ltr;margin-top:4px}
+.tile .v small{font:500 .7rem Vazirmatn;opacity:.7;margin-left:4px}
+.spark{margin-top:16px;padding:14px 18px}
+.spark svg{width:100%;height:64px;display:block}
+.spark polyline{fill:none;stroke:var(--c);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 5px var(--c))}
+h2{display:flex;align-items:center;gap:10px;font-size:1.15rem;margin:32px 0 4px}
+h2 .ic{color:var(--c)}
+.hint{opacity:.7;font-size:.85rem;margin:0 0 14px}
+.gals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.gal{--k:#fff;padding:14px;border-color:var(--k)}
+.gal h3{margin:0 0 10px;font-size:.98rem;display:flex;justify-content:space-between;align-items:center;color:var(--k);text-shadow:0 0 8px var(--k)}
+.gal h3 span{display:flex;align-items:center;gap:8px}
+.gal h3 em{font:900 .7rem 'Zen Maru Gothic';font-style:normal;background:var(--k);color:var(--ink);border-radius:99px;padding:1px 9px}
+.up{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px;border:2px dashed var(--k);border-radius:14px;cursor:pointer;font-size:.85rem;transition:.2s}
+.up:hover{background:rgba(255,255,255,.1);transform:scale(1.02)}
+.up input{display:none}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}
+.th div{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;border:2px solid #fff}
+.th img{width:100%;height:100%;object-fit:cover}
+.th button{position:absolute;top:3px;left:3px;width:22px;height:22px;border:0;border-radius:50%;background:#000c;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.th button .ic{width:12px;height:12px;stroke-width:3}
+html[lang=en] body{font-family:'Zen Maru Gothic','Vazirmatn',system-ui,sans-serif}
+.hbtns{display:flex;gap:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #140b3a;
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg,
+        #5ec8ff,
+        #9b6dff,
+        #e0609a
+    );
+    border-radius: 20px;
+    border: 2px solid #140b3a;
+    box-shadow: 0 0 12px rgba(94, 200, 255, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(
+        180deg,
+        #ffffff,
+        #5ec8ff,
+        #ff9ad5
+    );
+    box-shadow: 0 0 18px #5ec8ff;
+}
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: #9b6dff #140b3a;
+}
