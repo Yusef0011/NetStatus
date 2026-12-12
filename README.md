@@ -1,36 +1,32 @@
-# 🌸 Net Status — Anime Edition
+# 🌸 Net Status
 
-\<p align="center">   An anime-inspired internet status monitor that runs entirely in your browser.   \<br>   Monitor your connection, test your network speed, and personalize every connection status with your own images. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge\&logo=cloudflare\&logoColor=white)" alt="Cloudflare"> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 ---
 
 ## 🖼️ Preview
 
-\<!-- Replace with your actual screenshot -->
-
-\<p align="center">
-&#x20; \<img src="screenshots/dashboard.png" alt="Net Status Dashboard" width="90%">
-\</p>
+![Net Status Dashboard](screenshots/dashboard.png)
 
 ## ✨ Features
 
-| Feature              | Description                                                                  |
-| -------------------- | ---------------------------------------------------------------------------- |
-| 📡 Live Monitoring   | Automatically refreshes Ping and Jitter every 5 seconds.                     |
-| ⚡ Speed Test         | Measures Download and Upload speeds with an animated gauge.                  |
-| 📊 Connection Status | Four dynamic statuses: Offline, Weak, Okay, and Excellent.                   |
-| 🖼️ Custom Galleries | Upload images for each status using click or drag and drop.                  |
-| 🔀 Random Images     | Displays a random image when the status changes or a test finishes.          |
-| 🔒 Private Storage   | Images are stored locally in your browser using IndexedDB.                   |
-| 🌸 Anime Interface   | Starry skies, falling sakura petals, glowing effects, and animated elements. |
-| 🌐 Bilingual UI      | Switch between English and Persian with automatic LTR/RTL layout.            |
-| 🎨 Custom Scrollbar  | A gradient scrollbar matching the visual theme.                              |
+- 📡 **Live Monitoring** — Automatically updates Ping information every 5 seconds.
+- ⚡ **Speed Test** — Measures Download and Upload speeds with an animated gauge.
+- 📊 **Connection Status** — Four dynamic states: Offline, Weak, Okay, and Excellent.
+- 📶 **Ping & Jitter** — Measures latency and connection stability.
+- 🖼️ **Custom Galleries** — Upload personal images for each connection status.
+- 🔀 **Random Images** — Automatically displays images based on connection status.
+- 🔒 **Local Storage** — Saves uploaded images in your browser using IndexedDB.
+- 🌸 **Anime Interface** — Animated backgrounds, sakura petals, glowing effects, and visual details.
+- 🌐 **Bilingual UI** — Switch between Persian and English with automatic RTL/LTR layout.
+- 🎨 **Custom Scrollbar** — A gradient scrollbar matching the visual theme.
 
 ## 🚀 Getting Started
 
-Getting started is simple — no installation or build tools required.
+No installation or build tools required.
 
 1. Clone the repository:
 
@@ -39,10 +35,8 @@ Getting started is simple — no installation or build tools required.
    ```
 
 2. Open the project folder.
-
-3. Launch `index.html` in a modern browser.
-
-4. Press **Start Speed Test** and enjoy!
+3. Launch `index.html` in your browser.
+4. Click **Start Speed Test** and enjoy!
 
 ### 📁 Project Structure
 
@@ -53,9 +47,9 @@ NetStatus/
 └── script.js
 ```
 
-### 🌍 GitHub Pages
+## 🌍 GitHub Pages
 
-You can also host the project for free using GitHub Pages:
+You can host Net Status for free using GitHub Pages:
 
 1. Open your repository's **Settings**.
 2. Navigate to **Pages**.
@@ -63,33 +57,31 @@ You can also host the project for free using GitHub Pages:
 4. Choose the root folder (`/`).
 5. Save your settings.
 
-Your dashboard will be available online once GitHub Pages finishes deploying.
+Your dashboard will be available online after deployment.
 
 ## 📊 Connection Status
 
 The dashboard classifies your connection based on Ping and Download speed.
 
-| Status       | Condition                                        |
-| ------------ | ------------------------------------------------ |
-| 🟢 Excellent | Download ≥ 20 Mbps and Ping < 90 ms              |
-| 🔵 Okay      | Download ≥ 5 Mbps and Ping < 220 ms              |
-| 🟠 Weak      | Anything slower                                  |
-| 🔴 Offline   | No connection or the test server did not respond |
+| Status | Condition |
+|---|---|
+| 🟢 Excellent | Download ≥ 20 Mbps and Ping < 90 ms |
+| 🔵 Okay | Download ≥ 5 Mbps and Ping < 220 ms |
+| 🟠 Weak | Connection does not meet the conditions above |
+| 🔴 Offline | No connection or no response from the test server |
 
 ## 🖼️ Personalize Your Dashboard
 
 Make the dashboard your own!
 
-- Scroll down to the image gallery.
-- Choose a connection status.
-- Upload one or more images.
-- Use drag and drop or the file picker.
+1. Navigate to the image gallery.
+2. Select a connection status.
+3. Upload images using the file picker or drag and drop.
+4. Your images will be saved locally in your browser.
 
-Whenever the connection status changes or a speed test finishes, a random image from that status gallery will appear.
+When the connection status changes or a speed test finishes, a random image from that status gallery can appear.
 
-**Your images stay private.** They are stored in your browser and are never uploaded to an external server.
-
-If a status has no custom images, the dashboard displays a glowing animated icon instead.
+**Privacy:** Uploaded images are stored locally using IndexedDB and are not uploaded to an external server.
 
 ## ⚙️ Configuration
 
@@ -101,22 +93,22 @@ const BASE = 'https://speed.cloudflare.com';
 
 This server is used for Download and Upload measurements.
 
-If the server is unavailable on your network, you can replace it with another server that provides compatible `/__down` and `/__up` endpoints.
+Ping candidates are defined separately in `PING_TARGETS`.
 
-Ping candidates are defined in `PING_TARGETS`. The application tests the available candidates and selects the fastest one.
+## 📏 About Ping & Jitter
 
-## 📏 About Ping Accuracy
-
-Browsers cannot directly send ICMP or UDP packets through the standard Fetch API. Therefore, this project measures latency using small HTTPS requests.
+Net Status measures latency using HTTPS requests because standard browser APIs cannot directly send ICMP or UDP packets.
 
 The Ping test:
 
 - Checks multiple server candidates.
 - Uses multiple samples to estimate latency.
-- Selects the fastest candidate.
+- Selects the fastest available candidate.
 - Measures response time using browser performance timing.
 
-**Note:** Browser-based latency measurements are not identical to traditional ICMP Ping or in-game network measurements. Results can vary depending on the browser, server, and network conditions.
+**Jitter** represents the variation between consecutive Ping measurements.
+
+> Browser-based measurements are not identical to traditional ICMP Ping or in-game network latency. Results may vary depending on your browser, network, and selected server.
 
 ## 🛠️ Built With
 
@@ -124,32 +116,23 @@ The Ping test:
 - **CSS3** — Styling, animations, and responsive layout.
 - **Vanilla JavaScript** — Application logic and network tests.
 - **Fetch API** — Ping and Download measurements.
-- **XMLHttpRequest** — Upload progress tracking.
+- **XMLHttpRequest** — Upload measurements.
 - **IndexedDB** — Local image storage.
-- **SVG** — Lightweight vector icons.
 
 ## 🌐 Browser Support
 
-Works in recent versions of:
+Designed for modern browsers:
 
 - Google Chrome
 - Microsoft Edge
 - Mozilla Firefox
 - Safari
 
-The connection type indicator uses the Network Information API, which is primarily supported by Chromium-based browsers.
+Some connection information depends on browser API support and may not be available in every browser.
 
 ## 🤝 Contributing
 
-Ideas, suggestions, and contributions are welcome!
-
-Some possible future improvements:
-
-- Additional language support.
-- Speed test history and statistics.
-- Sound effects for connection status changes.
-- Light theme.
-- More customization options.
+Suggestions, bug reports, and contributions are welcome!
 
 Feel free to open an issue or submit a pull request.
 
@@ -157,12 +140,13 @@ Feel free to open an issue or submit a pull request.
 
 This project is released under the **MIT License**.
 
-You are free to use, modify, and distribute it while keeping the original license notice.
+You are free to use, modify, and distribute the project under the terms of the license.
 
 ---
 
-\<p align="center">
-&#x20; Made with ❤️ by \<strong>P O L M A X\</strong>
-&#x20; \<br>
-&#x20; \<sub>🌸 Stay connected. Stay creative.\</sub>
-\</p>
+## 👨‍💻 Author
+
+**P O L M A X**
+
+Made with ❤️
+
